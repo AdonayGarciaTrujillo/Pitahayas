@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Fondo verde -->
+  <rect width="512" height="512" fill="#16a34a" rx="80"/>
+  
+  <!-- Planta/hoja estilizada -->
+  <path d="M256 120 C200 120, 160 180, 180 240 C200 300, 240 320, 256 380 C272 320, 312 300, 332 240 C352 180, 312 120, 256 120 Z" fill="#ffffff" opacity="0.9"/>
+  
+  <!-- Tallo -->
+  <rect x="248" y="380" width="16" height="60" fill="#ffffff" opacity="0.9"/>
+  
+  <!-- Texto "P" para Plantas -->
+  <text x="256" y="320" font-family="Arial, sans-serif" font-size="180" font-weight="bold" fill="#16a34a" text-anchor="middle" dominant-baseline="middle">P</text>
+</svg>
+
